@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@ai-sdk/openai-compatible": "3.0.97",
-    "@ai-sdk/openai": "4.0.126",
+    "@ai-sdk/openai": "4.0.145",
     "ai": "7.0.186"
   }
 }
