@@ -11,6 +11,6 @@
   "dependencies": {
     "@ai-sdk/openai-compatible": "3.0.112",
     "@ai-sdk/openai": "4.0.145",
-    "ai": "7.1.21"
+    "ai": "7.1.22"
   }
 }
