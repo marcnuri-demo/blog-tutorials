@@ -14,7 +14,7 @@
   "dependencies": {
     "@ai-sdk/mcp": "2.0.122",
     "@modelcontextprotocol/client": "2.6.0",
-    "ai": "7.1.21",
+    "ai": "7.1.22",
     "ollama-ai-provider-v2": "4.1.0"
   }
 }
